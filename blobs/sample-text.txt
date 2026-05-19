@@ -1,0 +1,2 @@
+Hello, this is a sample text blob!
+This is a multi-line text file for testing blob storage.

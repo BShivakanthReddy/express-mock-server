@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company>
+  <name>Sample Corporation</name>
+  <founded>2020</founded>
+  <industry>Technology</industry>
+  
+  <departments>
+    <department id="dept-1">
+      <name>Engineering</name>
+      <employees>
+        <employee id="emp-1">
+          <name>John Doe</name>
+          <position>Senior Developer</position>
+          <email>john.doe@company.com</email>
+          <skills>
+            <skill>JavaScript</skill>
+            <skill>Python</skill>
+            <skill>React</skill>
+          </skills>
+        </employee>
+        <employee id="emp-2">
+          <name>Jane Smith</name>
+          <position>Frontend Developer</position>
+          <email>jane.smith@company.com</email>
+          <skills>
+            <skill>HTML</skill>
+            <skill>CSS</skill>
+            <skill>Vue.js</skill>
+          </skills>
+        </employee>
+      </employees>
+    </department>
+    
+    <department id="dept-2">
+      <name>Marketing</name>
+      <employees>
+        <employee id="emp-3">
+          <name>Bob Johnson</name>
+          <position>Marketing Manager</position>
+          <email>bob.johnson@company.com</email>
+          <skills>
+            <skill>Digital Marketing</skill>
+            <skill>SEO</skill>
+            <skill>Content Strategy</skill>
+          </skills>
+        </employee>
+      </employees>
+    </department>
+  </departments>
+  
+  <projects>
+    <project id="proj-1">
+      <name>Website Redesign</name>
+      <status>In Progress</status>
+      <budget>50000</budget>
+      <team>
+        <member>emp-1</member>
+        <member>emp-2</member>
+        <member>emp-3</member>
+      </team>
+    </project>
+  </projects>
+  
+  <metadata>
+    <lastUpdated>2024-01-15T10:30:00Z</lastUpdated>
+    <version>1.0</version>
+    <description>Sample XML file for testing blob storage</description>
+  </metadata>
+</company>

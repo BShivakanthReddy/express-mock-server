@@ -1,0 +1,18 @@
+{
+  "name": "Sample JSON Blob",
+  "description": "This is a sample JSON file for testing blob storage",
+  "data": {
+    "foo": "bar",
+    "answer": 42,
+    "items": [
+      "item1",
+      "item2",
+      "item3"
+    ],
+    "nested": {
+      "key": "value",
+      "number": 123.45
+    }
+  },
+  "timestamp": "2025-07-02T09:38:00.856Z"
+}
